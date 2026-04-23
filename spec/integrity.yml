@@ -365,6 +365,9 @@ data/pdfwriter-manual.pdf:
 data/portrait.pdf:
   :bytes: 288466
   :md5: dc2413fb949ee78fc1e2319ca4ffcd93
+data/postscript_cmap_test.pdf:
+  :bytes: 1139
+  :md5: 8d6a8a24d0ca2d7cef40c401ef0e33ed
 data/prev0.pdf:
   :bytes: 753
   :md5: 5c729e47a5bd097d312df70f913c6349
